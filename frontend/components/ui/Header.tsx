@@ -1,6 +1,6 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { Sun } from 'lucide-react-native';
+import { Battery, Sun } from 'lucide-react-native';
 import { solarTheme } from '@/constants/SolarTheme';
 
 export default function Header() {
@@ -8,7 +8,8 @@ export default function Header() {
     <View style={styles.bar}>
       <View style={styles.content}>
         <View style={styles.mark}>
-          <Sun size={19} color={solarTheme.color.gold} strokeWidth={2.2} />
+          <Sun size={24} color={solarTheme.color.green} strokeWidth={2.2} />
+          <Battery size={24} color={solarTheme.color.green} strokeWidth={2.2} />
         </View>
         <View>
           <Text style={styles.name}>MySolarPal</Text>
@@ -37,17 +38,16 @@ const styles = StyleSheet.create({
   },
   mark: {
     alignItems: 'center',
-    backgroundColor: solarTheme.color.forest,
-    borderRadius: solarTheme.radius.small,
-    height: 36,
+    flexDirection: 'row',
+    gap: solarTheme.space.xs,
     justifyContent: 'center',
-    width: 36,
+    marginRight: solarTheme.space.xs,
   },
   name: {
     color: solarTheme.color.ink,
     fontFamily: 'Outfit',
-    fontSize: 17,
-    fontWeight: '700',
+    fontSize: 20,
+    fontWeight: '600',
     lineHeight: 21,
   },
   caption: {
